@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dasha 19 — приглашение</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Bodoni+Moda:opsz,wght@6..96,800;6..96,900&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+/* VOICE: noble, evening, tender
+   IDEA: a velvet evening invitation, navy satin and burgundy, silver as jewellery
+   PICTURE: real satin, glitter, mosaic silver, burgundy table photos, Dasha as a child
+   COLOUR and TYPE: navy #0b1530, burgundy #5c1424, silver #c9ccd3, ivory #f4efe8; Bodoni Moda, Cormorant Garamond, Great Vibes
+   LAYOUT: one 9:16 card scaled to screen: intro, invitation, dress code; RSVP sheet */
+html,body{margin:0;height:100%;background:#070d1f;overflow:hidden}
+*{box-sizing:border-box}
+#st{position:absolute;left:50%;top:50%;width:1080px;height:1920px;overflow:hidden;font-family:'Cormorant Garamond',serif;color:#f4efe8}
+.a{position:absolute}
+img{display:block}
+.satin{background:#0b1530 url(img/navysatin.jpg) center/cover no-repeat}
+.glit{background:#0b1530 url(img/navyglit.jpg) center/cover no-repeat;animation:gl 8s ease-in-out infinite alternate}
+@keyframes gl{to{filter:brightness(1.18)}}
+.frameline{inset:36px;border:1.5px solid rgba(214,218,228,.5);border-radius:36px;pointer-events:none}
+.frameline::after{content:"";position:absolute;inset:10px;border:1px solid rgba(214,218,228,.22);border-radius:28px}
+.mos{background:url(img/mosaic.jpg) center/420px auto repeat;-webkit-background-clip:text;background-clip:text;color:transparent;animation:mm 10s linear infinite}
+@keyframes mm{to{background-position:420px 160px}}
+.shine{background:linear-gradient(110deg,transparent 42%,rgba(255,255,255,.9) 50%,transparent 58%) 0 0/300% 100% no-repeat;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 4.2s ease-in-out infinite}
+@keyframes sh{0%{background-position:120% 0}60%,100%{background-position:-20% 0}}
+.frame{background:linear-gradient(160deg,#fff 0%,#d9d9de 40%,#f4f4f6 60%,#bcbdc4 100%);box-shadow:0 24px 44px rgba(0,0,0,.55)}
+.sway{animation:sw 6s ease-in-out infinite}
+@keyframes sw{0%,100%{transform:rotate(var(--r)) translateY(0)}50%{transform:rotate(calc(var(--r) + 2deg)) translateY(-8px)}}
+.bob{animation:bb 5s ease-in-out infinite}
+@keyframes bb{0%,100%{transform:translateY(0) rotate(var(--r))}50%{transform:translateY(-12px) rotate(calc(var(--r) + 3deg))}}
+.tw{animation:tw 2.8s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.15;transform:scale(.5)}50%{opacity:1;transform:scale(1) rotate(30deg)}}
+.rise{border-radius:50%;background:#fff;animation:rs linear infinite}
+@keyframes rs{0%{transform:translateY(0) scale(.6);opacity:0}15%{opacity:.9}50%{opacity:.3}65%{opacity:.9}100%{transform:translateY(-240px) scale(1);opacity:0}}
+.card{background:linear-gradient(160deg,rgba(20,3,8,.12),rgba(20,3,8,.38)),url(img/winesatin.jpg) center/cover;text-shadow:0 2px 10px rgba(20,2,6,.55);border:0;border-radius:32px;box-shadow:0 30px 60px rgba(0,0,0,.5),inset 0 0 40px rgba(10,1,4,.35)}
+.gstar{background:url(img/stars.jpg) center/260px auto;clip-path:polygon(50% 0%,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%);animation:spin 14s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hat{background:url(img/stars.jpg) center/200px auto;clip-path:polygon(50% 0%,100% 100%,0% 100%)}
+.swwine{background:url(img/winesatin.jpg) 60% 30%/260% auto}
+.swblue{background:url(img/navysatin.jpg) 30% 40%/260% auto}
+.swsilver{background:url(img/jewels.jpg) center 30%/cover}
+.mosdot{background:url(img/mosaic.jpg) center/200px}
+.btn{font:700 38px/1 'Cormorant Garamond',serif;letter-spacing:.14em;color:#1a1420;background:linear-gradient(180deg,#fbfbfc,#c9ccd3);border:0;border-radius:999px;padding:28px 56px;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.45);text-decoration:none;display:inline-block}
+.btn.ghost{background:rgba(11,21,48,.55);color:#f4efe8;border:2px solid rgba(214,218,228,.8);box-shadow:none}
+.btn:focus-visible,.arr:focus-visible{outline:4px solid #fff;outline-offset:6px}
+.lbl{font-size:29px;font-weight:700;letter-spacing:.4em;padding-left:.4em;color:#c8d3e6}
+.cap{height:60px;display:flex;align-items:center;justify-content:center;font:400 46px/1 'Great Vibes',cursive;color:#3a1520}
+.pc{position:absolute;top:20px;left:350px;width:380px;padding:14px 14px 0;cursor:pointer;transition:transform .7s cubic-bezier(.22,1,.36,1),opacity .7s}
+.pc img{width:352px;height:380px;object-fit:cover;pointer-events:none}
+.arr{position:absolute;top:200px;width:88px;height:88px;border-radius:50%;border:2px solid rgba(214,218,228,.8);background:rgba(74,15,30,.75);color:#f4efe8;font-size:44px;line-height:1;cursor:pointer;z-index:20}
+.cdot{width:14px;height:14px;border-radius:50%;background:#f4efe8;opacity:.35;transition:opacity .4s}
+#intro{inset:0;z-index:50;cursor:pointer;transition:opacity 1.8s cubic-bezier(.65,0,.35,1),transform 1.8s cubic-bezier(.65,0,.35,1),filter 1.8s,visibility 1.8s}
+#intro.gone{opacity:0;visibility:hidden;transform:scale(1.08);filter:blur(14px)}
+.fin{opacity:0;animation:fi 1.2s ease forwards}
+@keyframes fi{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.pop{opacity:0;animation:pp .9s cubic-bezier(.2,1.4,.4,1) forwards}
+@keyframes pp{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:scale(1)}}
+.draw{stroke-dasharray:900;stroke-dashoffset:900;animation:dr 2.4s ease forwards}
+@keyframes dr{to{stroke-dashoffset:0}}
+#dress{inset:0;z-index:30;opacity:0;visibility:hidden;transform:translateY(60px) scale(.97);transition:opacity .9s cubic-bezier(.22,1,.36,1),transform .9s cubic-bezier(.22,1,.36,1),visibility .9s}
+#dress.on{opacity:1;visibility:visible;transform:none}
+#dress .pgk>*{opacity:0;transform:translateY(18px);transition:opacity .8s,transform .8s}
+#dress.on .pgk>*{opacity:1;transform:none}
+#dress.on .pgk>*:nth-child(1){transition-delay:.35s}#dress.on .pgk>*:nth-child(2){transition-delay:.5s}#dress.on .pgk>*:nth-child(3){transition-delay:.65s}#dress.on .pgk>*:nth-child(4){transition-delay:.8s}#dress.on .pgk>*:nth-child(5){transition-delay:.95s}
+#sheet{inset:0;z-index:40;background:rgba(7,13,31,.9);display:flex;opacity:0;visibility:hidden;transition:opacity .6s,visibility .6s;flex-direction:column;align-items:center;justify-content:center;gap:40px;text-align:center;padding:80px}
+#sheet.on{opacity:1;visibility:visible}
+#sheet h2{margin:0;font:400 120px/1.1 'Great Vibes',cursive}
+#sheet p{margin:0;font-size:38px;line-height:1.45;color:#e6e1da;max-width:820px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="st" class="glit">
+  <div class="a" style="inset:0;background:linear-gradient(180deg,rgba(6,12,30,.55),rgba(6,12,30,.3) 40%,rgba(6,12,30,.62))"></div>
+  <div class="a frameline"></div>
+  <div id="fx"></div>
+
+  <div class="a" style="top:70px;left:0;right:0;text-align:center">
+    <div style="position:relative;height:470px">
+      <div class="mos" style="position:absolute;inset:0;font:900 440px/1 'Bodoni Moda',serif;letter-spacing:-.03em;filter:drop-shadow(0 0 1.5px #fff) drop-shadow(0 20px 36px rgba(0,0,0,.6))">19</div>
+      <div class="shine" aria-hidden="true" style="position:absolute;inset:0;font:900 440px/1 'Bodoni Moda',serif;letter-spacing:-.03em;mix-blend-mode:screen">19</div>
+    </div>
+  </div>
+  <div class="a" style="top:400px;left:0;right:0;text-align:center;font:400 230px/1 'Great Vibes',cursive;text-shadow:0 0 30px rgba(244,239,232,.35),0 8px 30px rgba(0,0,0,.6)">Dasha</div>
+  <div class="a lbl" style="top:660px;left:0;right:0;text-align:center">ОТМЕЧАЕТ ДЕНЬ РОЖДЕНИЯ</div>
+
+  <div class="a frame sway" style="top:760px;left:90px;width:280px;padding:12px 12px 34px;--r:-6deg"><img src="img/cherries.jpg" alt="Вишня в серебряных вазочках" style="width:256px;height:290px;object-fit:cover;object-position:center 40%"></div>
+  <div class="a frame sway" style="top:735px;left:400px;width:280px;padding:12px 12px 34px;--r:2deg;animation-delay:-2s;z-index:2"><img src="img/party.jpg" alt="Праздничный стол с вишней и диско-шарами" style="width:256px;height:290px;object-fit:cover"></div>
+  <div class="a frame sway" style="top:765px;left:710px;width:280px;padding:12px 12px 34px;--r:7deg;animation-delay:-3.6s"><img src="img/velvet.jpg" alt="Бордовый бархат и серебро на столе" style="width:256px;height:290px;object-fit:cover"></div>
+
+  <div class="a card" style="top:1170px;left:110px;right:110px;padding:50px 40px;display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center">
+    <div style="font:700 118px/1 'Cormorant Garamond',serif">6 декабря</div>
+    <div class="lbl" style="font-size:34px;letter-spacing:.32em;padding-left:.32em">ВОСКРЕСЕНЬЕ · 16:00</div>
+    <div style="width:120px;height:1.5px;margin:6px 0;background:linear-gradient(90deg,transparent,#d6dae4,transparent)"></div>
+    <div style="font:italic 600 58px/1.1 'Cormorant Garamond',serif">кулинарная студия «Вилка»</div>
+    <div style="font-size:36px;font-weight:600">Республиканская ул., 61, Ярославль</div>
+    <div style="font-size:30px;font-weight:600;color:#e2c9cf">вход с угла здания, 3 этаж</div>
+  </div>
+
+  <div class="a" style="bottom:90px;left:0;right:0;display:flex;gap:28px;justify-content:center;z-index:5">
+    <button class="btn ghost" id="openDress" type="button">ДРЕСС-КОД</button>
+    <button class="btn" id="openSheet" type="button">ОТВЕТИТЬ ✦</button>
+  </div>
+
+  <div class="a satin" id="dress" role="dialog" aria-modal="true" aria-labelledby="drT">
+    <div class="a" style="inset:0;background:radial-gradient(ellipse at 50% 30%,rgba(6,12,30,.15),rgba(6,12,30,.55) 80%)"></div>
+    <div class="a frameline"></div>
+    <div id="fx2"></div>
+    <div class="a" style="top:150px;left:60px;right:60px;text-align:center">
+      <div id="drT" style="font:400 160px/1 'Great Vibes',cursive;text-shadow:0 0 30px rgba(244,239,232,.3)">Дресс-код</div>
+      <div style="display:flex;justify-content:center;gap:70px;margin-top:24px"><div style="display:flex;flex-direction:column;align-items:center;gap:14px"><div style="padding:6px;border:1.5px solid rgba(214,218,228,.7);border-radius:66px 66px 8px 8px;box-shadow:0 18px 30px rgba(0,0,0,.45)"><div class="swwine" style="width:120px;height:150px;border-radius:60px 60px 4px 4px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.15),inset 0 -30px 40px rgba(0,0,0,.35)"></div></div><div style="font:italic 600 40px/1 'Cormorant Garamond',serif;color:#f4efe8">бордовый</div></div><div style="display:flex;flex-direction:column;align-items:center;gap:14px"><div style="padding:6px;border:1.5px solid rgba(214,218,228,.7);border-radius:66px 66px 8px 8px;box-shadow:0 18px 30px rgba(0,0,0,.45)"><div class="swblue" style="width:120px;height:150px;border-radius:60px 60px 4px 4px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.15),inset 0 -30px 40px rgba(0,0,0,.35)"></div></div><div style="font:italic 600 40px/1 'Cormorant Garamond',serif;color:#f4efe8">синий</div></div><div style="display:flex;flex-direction:column;align-items:center;gap:14px"><div style="padding:6px;border:1.5px solid rgba(214,218,228,.7);border-radius:66px 66px 8px 8px;box-shadow:0 18px 30px rgba(0,0,0,.45)"><div class="swsilver" style="width:120px;height:150px;border-radius:60px 60px 4px 4px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.15),inset 0 -30px 40px rgba(0,0,0,.35)"></div></div><div style="font:italic 600 40px/1 'Cormorant Garamond',serif;color:#f4efe8">серебро</div></div></div>
+    </div>
+    <div class="a" id="car" style="top:560px;left:0;width:1080px;height:500px;touch-action:pan-y">
+      <div id="cards"></div>
+      <button class="arr" type="button" id="cPrev" aria-label="Предыдущее фото" style="left:60px">‹</button>
+      <button class="arr" type="button" id="cNext" aria-label="Следующее фото" style="right:60px">›</button>
+      <div id="cdots" style="position:absolute;top:478px;left:0;right:0;display:flex;justify-content:center;gap:14px"></div>
+    </div>
+    <div class="a card pgk" style="top:1100px;left:110px;right:110px;padding:44px 50px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:18px">
+      <div style="font-size:35px;font-weight:600;line-height:1.5">бордовый, синий или любые тёмные тона — и&nbsp;серебряная деталь: серьги, заколка, брошь или&nbsp;блестящие тени</div>
+      <div style="width:120px;height:1.5px;background:linear-gradient(90deg,transparent,#d6dae4,transparent)"></div>
+      <div class="lbl" style="font-size:36px;letter-spacing:.3em;padding-left:.3em;color:#f4efe8">И ГЛАВНОЕ — УДОБНО</div>
+      <div style="font-size:35px;font-weight:600;line-height:1.5;color:#efe6e2">у нас кулинарный мастер-класс: будем готовить, поэтому выбирай одежду, в&nbsp;которой легко двигаться</div>
+      <div style="font:400 58px/1.1 'Great Vibes',cursive;margin-top:6px">дресс-код по желанию — главное, приходи ✦</div>
+    </div>
+    <div class="a" style="bottom:80px;left:0;right:0;text-align:center"><button class="btn ghost" id="closeDress" type="button">← К ПРИГЛАШЕНИЮ</button></div>
+  </div>
+
+  <div class="a" id="sheet" role="dialog" aria-modal="true" aria-labelledby="shT">
+    <h2 id="shT">Ты придёшь?</h2>
+    <p id="shP">Нажми на ответ, и Даша узнает</p>
+    <div id="choice" style="display:flex;flex-direction:column;gap:28px;align-items:center">
+      <button class="btn" type="button" data-a="yes">Я ПРИДУ ✦</button>
+      <button class="btn ghost" type="button" data-a="no">НЕ СМОГУ</button>
+    </div>
+    <div id="done" style="display:none;flex-direction:column;align-items:center;gap:30px">
+      <p id="doneTxt"></p>
+      <a class="btn" id="tg" href="#" target="_blank" rel="noopener">ОТПРАВИТЬ ДАШЕ В TELEGRAM</a>
+    </div>
+    <button class="btn ghost" type="button" id="closeSheet" style="font-size:31px;padding:20px 44px">ЗАКРЫТЬ</button>
+  </div>
+
+  <div class="a satin" id="intro" role="button" tabindex="0" aria-label="Открыть приглашение">
+    <div class="a" style="inset:0;background:radial-gradient(ellipse at 50% 45%,rgba(6,12,30,.1),rgba(6,12,30,.6) 80%),radial-gradient(circle at 10% 95%,rgba(110,26,44,.55),rgba(110,26,44,0) 45%)"></div>
+    <div class="a frameline"></div>
+    <div class="a bob" style="top:150px;left:430px;width:220px;--r:-6deg;animation-delay:-1s"><img class="pop" src="img/dog.png" alt="" style="width:220px;filter:drop-shadow(0 16px 22px rgba(0,0,0,.5));animation-delay:.2s"></div>
+    <div class="a gstar" style="top:470px;left:120px;width:80px;height:80px"></div>
+    <div class="a gstar" style="top:1180px;left:150px;width:100px;height:100px;animation-direction:reverse"></div>
+    <div id="fx3"></div>
+    <div class="a" style="top:560px;left:0;right:0;display:flex;flex-direction:column;align-items:center;text-align:center">
+      <svg viewBox="0 0 400 80" style="width:560px;height:112px" aria-hidden="true">
+        <defs><linearGradient id="orn" x1="0" x2="1"><stop offset="0" stop-color="#7d8296"/><stop offset=".5" stop-color="#f4efe8"/><stop offset="1" stop-color="#7d8296"/></linearGradient>
+        <g id="ornG"><path class="draw" d="M8 52C58 12 108 10 150 40C166 52 186 54 200 38C214 54 234 52 250 40C292 10 342 12 392 52" fill="none" stroke="url(#orn)" stroke-width="2.4" stroke-linecap="round"/><path class="draw" d="M150 40C138 18 116 22 120 38C124 50 142 48 140 36M250 40C262 18 284 22 280 38C276 50 258 48 260 36M60 34C46 22 30 28 34 40C38 50 52 46 50 38M340 34C354 22 370 28 366 40C362 50 348 46 350 38" fill="none" stroke="url(#orn)" stroke-width="2" stroke-linecap="round" style="animation-delay:.4s"/></g></defs>
+        <use href="#ornG"/><path class="fin" d="M200 14L206 24L200 34L194 24Z" fill="#f4efe8" style="animation-delay:1.2s"/>
+      </svg>
+      <div class="fin lbl" id="gr" style="margin-top:16px;font-size:38px;letter-spacing:.45em;padding-left:.45em;animation-delay:.7s"></div>
+      <div class="fin" id="nm" style="font:400 210px/1.12 'Great Vibes',cursive;padding:0 60px;text-shadow:0 0 30px rgba(244,239,232,.35);animation-delay:1.2s"></div>
+      <div class="fin" id="ph" style="font:400 80px/1.15 'Great Vibes',cursive;color:#efe6e2;max-width:760px;animation-delay:2s"></div>
+      <svg viewBox="0 0 400 80" style="width:560px;height:112px;margin-top:10px;transform:scaleY(-1)" aria-hidden="true"><use href="#ornG"/></svg>
+    </div>
+    <div class="a pop" style="right:-20px;bottom:-40px;width:420px;height:594px;animation-delay:.5s">
+      <img src="img/kid3.png" alt="Даша в детстве" style="width:420px;height:594px;filter:drop-shadow(3px 0 0 #e9ebf0) drop-shadow(-3px 0 0 #e9ebf0) drop-shadow(0 -3px 0 #e9ebf0) drop-shadow(0 10px 18px rgba(0,0,0,.35))">
+      <div class="a hat" style="top:-42px;left:44px;width:160px;height:180px;transform:rotate(-12deg);filter:drop-shadow(0 6px 8px rgba(0,0,0,.3))"></div>
+      <div class="a" style="top:-59px;left:87px;width:38px;height:38px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff,#b9bac2 60%,#7d7e88);box-shadow:0 4px 8px rgba(0,0,0,.25)"></div>
+    </div>
+  </div>
+</div>
+<script>
+{
+const G={lesya:'Леся',sonya:'Соня','mama-lena':'Мама Лена',tanya:'Таня',nyusha:'Нюша'};
+const st=document.getElementById('st');
+const fit=()=>{const k=Math.min(innerWidth/1080,innerHeight/1920);st.style.transform=`translate(-50%,-50%) scale(${k})`};
+addEventListener('resize',fit);fit();
+
+let seed=6;const r=()=>{seed=(seed*9301+49297)%233280;return seed/233280};
+const spk='<path d="M12 0C13 8 16 11 24 12C16 13 13 16 12 24C11 16 8 13 0 12C8 11 11 8 12 0Z" fill="#fff"/>';
+const sparkles=(n,dots)=>{let h='';for(let i=0;i<dots;i++){const s=(1.5+r()*3.5).toFixed(1);h+=`<div class="a rise" style="left:${Math.round(60+r()*960)}px;top:${Math.round(200+r()*1600)}px;width:${s}px;height:${s}px;box-shadow:0 0 ${Math.round(4+r()*8)}px #fff;animation-duration:${(6+r()*6).toFixed(1)}s;animation-delay:${(-r()*10).toFixed(1)}s"></div>`}
+for(let i=0;i<n;i++){const s=Math.round(16+r()*30);h+=`<svg class="a tw" viewBox="0 0 24 24" aria-hidden="true" style="left:${Math.round(60+r()*940)}px;top:${Math.round(80+r()*1760)}px;width:${s}px;height:${s}px;animation-delay:${(r()*3).toFixed(1)}s;filter:drop-shadow(0 0 8px #fff)">${spk}</svg>`}return h};
+document.getElementById('fx').innerHTML=sparkles(10,30);
+document.getElementById('fx2').innerHTML=sparkles(8,16);
+document.getElementById('fx3').innerHTML=sparkles(8,20);
+
+const key=(location.hash||'').slice(1),name=G[key]||'';
+const gr=document.getElementById('gr'),nm=document.getElementById('nm'),ph=document.getElementById('ph');
+if(name){gr.textContent='ДОРОГАЯ';nm.textContent=name;ph.textContent='жду тебя на своём празднике'}
+else{gr.textContent='ДОРОГИЕ';nm.textContent='друзья';ph.textContent='жду вас на своём празднике'}
+
+const intro=document.getElementById('intro');
+const hide=()=>intro.classList.add('gone');
+const tmr=setTimeout(hide,6500);
+intro.addEventListener('click',()=>{clearTimeout(tmr);hide()});
+intro.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();clearTimeout(tmr);hide()}});
+
+const dr=document.getElementById('dress');
+document.getElementById('openDress').addEventListener('click',()=>dr.classList.add('on'));
+document.getElementById('closeDress').addEventListener('click',()=>dr.classList.remove('on'));
+
+const pics=[['croc.jpg','бордовый','Бордовая кожа'],['jewels.jpg','+ серебро','Серебряные украшения со стразами'],['satin.jpg','синий атлас','Синий атлас и диско-шары'],['tileswine.jpg','мозаика','Бордовая мозаика'],['navyglit.jpg','синий блеск','Тёмно-синие блёстки']];
+const cardsEl=document.getElementById('cards'),dotsEl=document.getElementById('cdots');
+cardsEl.innerHTML=pics.map(q=>`<div class="frame pc"><img src="img/${q[0]}" alt="${q[2]}" draggable="false"><div class="cap">${q[1]}</div></div>`).join('');
+dotsEl.innerHTML=pics.map(()=>'<div class="cdot"></div>').join('');
+const cEls=[...cardsEl.children],dEls=[...dotsEl.children],N=pics.length;let cur=0,sx=null,swiped=false;
+const lay=()=>{cEls.forEach((el,i)=>{let o=i-cur;if(o>N/2)o-=N;if(o<-N/2)o+=N;const ao=Math.abs(o);el.style.transform=`translateX(${o*400}px) rotate(${o===0?-2:o*7}deg) scale(${o===0?1:.78})`;el.style.opacity=ao===0?1:ao===1?.55:0;el.style.zIndex=10-ao});dEls.forEach((d,i)=>d.style.opacity=i===cur?1:.35)};
+const goTo=i=>{cur=((i%N)+N)%N;lay()};lay();
+cEls.forEach((el,i)=>el.addEventListener('click',()=>{if(swiped){swiped=false;return}goTo(i)}));
+document.getElementById('cPrev').addEventListener('click',()=>goTo(cur-1));
+document.getElementById('cNext').addEventListener('click',()=>goTo(cur+1));
+const car=document.getElementById('car');
+car.addEventListener('pointerdown',e=>{sx=e.clientX});
+car.addEventListener('pointerup',e=>{if(sx==null)return;const d=e.clientX-sx;sx=null;if(Math.abs(d)>40){swiped=true;setTimeout(()=>swiped=false,300);goTo(cur+(d<0?1:-1))}});
+addEventListener('keydown',e=>{if(!dr.classList.contains('on'))return;if(e.key==='ArrowLeft')goTo(cur-1);if(e.key==='ArrowRight')goTo(cur+1)});
+
+const sheet=document.getElementById('sheet');
+document.getElementById('openSheet').addEventListener('click',()=>sheet.classList.add('on'));
+document.getElementById('closeSheet').addEventListener('click',()=>sheet.classList.remove('on'));
+const who=name||'Гость';
+sheet.querySelectorAll('[data-a]').forEach(b=>b.addEventListener('click',()=>{
+  const yes=b.dataset.a==='yes';
+  const msg=yes?`Даша, я приду на твой день рождения 6 декабря! ✨ — ${who}`:`Даша, к сожалению, не смогу прийти 6 декабря, но поздравляю тебя! — ${who}`;
+  document.getElementById('tg').href='https://t.me/share/url?url='+encodeURIComponent(msg);
+  document.getElementById('doneTxt').textContent=yes?'Ура! Отправь Даше ответ, чтобы она точно знала:':'Жаль! Отправь Даше пару слов:';
+  document.getElementById('done').style.display='flex';
+  document.getElementById('choice').style.display='none';
+  document.getElementById('shP').style.display='none';
+}));
+}
+</script>
+</body>
+</html>
